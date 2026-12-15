@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Matematika Ceria - belajar dan berlatih matematika untuk kelas 1 dan 2 SD.">
+  <title>Matematika Ceria | Belajar Matematika Kelas 1–2 SD</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Matematika Ceria - Beranda">
+      <span class="brand-icon">✏️</span>
+      <span><strong>Matematika Ceria</strong><small>Belajar jadi menyenangkan!</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#beranda" class="nav-link active">Beranda</a>
+      <a href="#materi" class="nav-link">Materi</a>
+      <a href="#latihan" class="nav-link">Latihan Soal</a>
+      <a href="#tentang" class="nav-link">Tentang</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <span class="eyebrow">🌈 Untuk Kelas 1–2 SD</span>
+        <h1>Belajar Matematika<br><span>Asyik dan Ceria!</span></h1>
+        <p>Yuk, belajar berhitung, mengenal angka, dan mengerjakan soal dengan cara yang menyenangkan.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#materi">Mulai Belajar <span>→</span></a>
+          <a class="btn btn-light" href="#latihan">Coba Latihan</a>
+        </div>
+        <div class="hero-note">⭐ Pelan-pelan, yang penting terus mencoba!</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun">☀️</div>
+        <div class="art-card">
+          <div class="number-row"><span>1</span><span>2</span><span>3</span></div>
+          <div class="big-pencil">✏️</div>
+          <div class="art-caption">Aku suka matematika!</div>
+        </div>
+        <div class="floating f-one">＋</div><div class="floating f-two">−</div><div class="floating f-three">⭐</div>
+      </div>
+    </section>
+
+    <section class="section quick-section">
+      <div class="quick-card"><span class="quick-icon purple">📚</span><div><strong id="materiCount">6 Materi</strong><small>Topik pembelajaran</small></div></div>
+      <div class="quick-card"><span class="quick-icon orange">📝</span><div><strong>Latihan Mandiri</strong><small>Kerjakan sesuai kemampuan</small></div></div>
+      <div class="quick-card"><span class="quick-icon green">🏆</span><div><strong>Nilai Otomatis</strong><small>Langsung lihat hasilnya</small></div></div>
+    </section>
+
+    <section class="section" id="materi">
+      <div class="section-heading">
+        <div><span class="eyebrow">Pilih topik</span><h2>Yuk, Belajar Materi!</h2><p>Pilih materi yang ingin kamu pelajari.</p></div>
+        <span class="heading-doodle">✦</span>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter kelas">
+        <button class="filter-btn active" data-filter="Semua">Semua Materi</button>
+        <button class="filter-btn" data-filter="Kelas 1">Kelas 1</button>
+        <button class="filter-btn" data-filter="Kelas 2">Kelas 2</button>
+      </div>
+      <div class="topic-grid" id="topicGrid"></div>
+    </section>
+
+    <section class="practice-section" id="latihan">
+      <div class="section practice-wrap">
+        <div class="section-heading">
+          <div><span class="eyebrow">Saatnya mencoba</span><h2>Latihan Soal</h2><p>Pilih materi, lalu jawab pertanyaannya.</p></div>
+          <span class="heading-doodle">✏️</span>
+        </div>
+        <div class="quiz-panel">
+          <div class="quiz-top">
+            <label for="quizTopic">Pilih materi latihan</label>
+            <select id="quizTopic" aria-label="Pilih materi latihan"></select>
+            <button class="btn btn-primary" id="startQuiz">Mulai Latihan</button>
+          </div>
+          <div id="quizArea" class="quiz-area">
+            <div class="quiz-empty"><div>🧠</div><h3>Siap mengasah kemampuan?</h3><p>Pilih materi di atas, kemudian tekan “Mulai Latihan”.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="tentang">
+      <div class="about-emoji">🌟</div>
+      <div><span class="eyebrow">Tentang website</span><h2>Belajar sedikit demi sedikit</h2><p>Matematika Ceria dibuat sebagai teman belajar matematika untuk siswa kelas 1 dan 2 SD. Baca materi, pahami contoh, lalu coba latihan soalnya.</p></div>
+    </section>
+  </main>
+
+  <footer><strong>Matematika Ceria</strong><span>Belajar, berlatih, dan bertumbuh. 💛</span><small>© <span id="year"></span> Matematika Ceria</small></footer>
+  <script src="materi/penjumlahan.js"></script>
+  <script src="materi/pengurangan.js"></script>
+  <script src="materi/perkalian.js"></script>
+  <script src="materi/pembagian.js"></script>
+  <script src="materi/nilai-tempat.js"></script>
+  <script src="materi/bangun-datar.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
